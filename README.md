@@ -7,7 +7,7 @@
 # Skorpion Extension
 Skorpion syntax highlighting extension for Notepad++
 
-##### Adding:
+#### Adding:
 - Syntax highlighting in Skorpion's files (`.sk`, `.spc`)
 
 ## Version
